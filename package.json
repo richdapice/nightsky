@@ -1,0 +1,38 @@
+{
+  "name": "@richdapice/nightsky",
+  "version": "1.0.0",
+  "description": "A tiny, dependency-free terminal night-sky animation (twinkling stars + meteors).",
+  "type": "module",
+  "bin": {
+    "nightsky": "bin/nightsky.mjs"
+  },
+  "files": [
+    "bin/"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "scripts": {
+    "start": "node bin/nightsky.mjs"
+  },
+  "keywords": [
+    "terminal",
+    "cli",
+    "animation",
+    "ansi",
+    "night-sky",
+    "stars",
+    "meteor",
+    "screensaver"
+  ],
+  "author": "richdapice",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/richdapice/nightsky.git"
+  },
+  "bugs": {
+    "url": "https://github.com/richdapice/nightsky/issues"
+  },
+  "homepage": "https://github.com/richdapice/nightsky#readme"
+}
